@@ -52,6 +52,7 @@ import one.oktw.galaxy.gui.view.GridGUIView
 ```kotlin
         Button(ButtonType.PLANET_O).createItemStack()
             .apply {
+                // must have some unique uuid
                 offer(DataUUID(UUID.randomUUID()))
                 offer(Keys.DISPLAY_NAME, Text.of(TextColors.GREEN, TextStyles.BOLD, "overworld"))
             }
