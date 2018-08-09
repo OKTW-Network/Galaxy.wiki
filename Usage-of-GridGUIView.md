@@ -79,4 +79,7 @@ import one.oktw.galaxy.gui.view.GridGUIView
         val data: Action = view.getDataOf(event.cursorTransaction.default.orElse(null)?.createStack())
         // get the name and index in view of the itemStack
         val (name, index) = view.getNameOf(event.cursorTransaction.default.orElse(null)?.createStack())
+
+        // get information about the event, like if it will affect the view, or it will only affect user backpack
+        val detail = view.getDetail(event)
 ```
